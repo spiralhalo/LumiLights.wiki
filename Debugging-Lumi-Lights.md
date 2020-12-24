@@ -1,3 +1,5 @@
+**This guide is mostly useful if your world FAILS to render due to Lumi Lights (or other shader packs).** Failing to render can be indicated by the world being rendered in pitch black.
+
 To begin debugging, open Canvas settings (Options > Video Settings > Canvas) and then set **Enable Shader Debug** in the **Debug** section to **Yes**.
 
 [[/img/2020-12-24 16_58_40.png]]
