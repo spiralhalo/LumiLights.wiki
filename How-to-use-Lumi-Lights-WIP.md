@@ -1,4 +1,4 @@
-**The ultimate guide for using Lumi Lights WIP** (as of February 28)
+**A decent guide for using Lumi Lights WIP** (as of February 28)
 - Lumi Lights "`wip`/dev" is a in-development version of Lumi Lights that adds advanced shader features including shadows and reflections
 - Lumi Lights "`unified`/release/production version" is the released version of Lumi Lights made for the current Curseforge release of Canvas
 - if you go to the Lumi Lights website, you can grab the latest version of Lumi Lights `unified`, instead..
