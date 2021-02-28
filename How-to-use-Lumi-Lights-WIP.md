@@ -5,7 +5,7 @@
 - this guide is for using the `wip` version. it requires some knowledge of making resource packs and downloading github files. please look those up if you don't already know
 
 **How to use Lumi Lights WIP**
-1. step 1 - create a resource pack from these sources:
+1. step 1 - create resource pack(s) from these sources:
   - for Lumi Lights, Lumi Lights `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
   - for Lumi PBR Ext, Lumi PBR Ext `wip` branch: https://github.com/spiralhalo/LumiPBRExt/tree/wip
   - for Lumi PBR Compat, currently doesn't require special branch but support is limited
