@@ -1,14 +1,14 @@
 **The ultimate guide for using Lumi Lights WIP** (as of February 28)
 - Lumi Lights "wip/dev" is a in-development version of Lumi Lights that adds advanced shader features including shadows and reflections
 - Lumi Lights "unified/release/production version" is the released version of Lumi Lights made for the current curse forge release of Canvas
-- if you go to the Lumi Lights website, you can grab the latest version of Lumi Lights unified. this guide is for using the `wip` version
+- if you go to the Lumi Lights website, you can grab the latest version of Lumi Lights unified, instead..
+- this guide is for using the `wip` version. it requires some knowledge of making resource packs and downloading github files. please look those up if you don't already know
 
 **How to use Lumi Lights WIP**
 1. step 1 - create a resource pack from these sources:
   - for Lumi Lights, Lumi Lights `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
   - for Lumi PBR Ext, Lumi PBR Ext `wip` branch: https://github.com/spiralhalo/LumiPBRExt
   - for Lumi PBR Compat, currently doesn't require special branch but support is limited
-  - requires knowledge of resource packs and downloading github files
 2. step 2 - download [Canvas github release](https://github.com/grondag/canvas/releases) version that matches the latest Lumi Lights "update" commit. (e.g. commit "Update to 1454" means it requires Canvas 1.0.1454) alternatively, check out #work-in-progress for updates
 3. step 3 - put the files in the respective folders
 4. step 4 - in minecraft, goto video settings -> Canvas. change the pipeline to `Lumi Lights` or `Lumi Shadow xx`
