@@ -9,9 +9,8 @@
   - for Lumi Lights, Lumi Lights `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
   - for Lumi PBR Ext, Lumi PBR Ext `wip` branch: https://github.com/spiralhalo/LumiPBRExt/tree/wip
   - for Lumi PBR Compat, currently unsupported.
-2. step 2 - download [latest Canvas github release](https://github.com/grondag/canvas/releases). **If it doesn't RENDER, check the commit log of `wip` branch to see the latest supported Canvas version.**
-3. step 3 - install Canvas (put the jar in `mods` folder) and optionally Fabric API (if you use Fabric you'd know it)
-4. step 4 - put Lumi Lights, etc. in `resourcepacks` folder. **If they don't show up in resourcepacks menu, try unzipping the zip files directly into `resourcepacks`.**
+2. step 2 - install [latest Canvas github release](https://github.com/grondag/canvas/releases). **If it doesn't RENDER, check the commit log of `wip` branch to see the latest supported Canvas version.**
+3. step 3 - put Lumi Lights, etc. in `resourcepacks` folder. **If they don't show up in resourcepacks menu, try unzipping the zip files directly into `resourcepacks`.**
 4. step 4 - in Minecraft, go to video settings -> Canvas. change the pipeline to `Lumi Lights` or `Lumi Shadow xx`
 
 **Troubleshooting**
