@@ -9,8 +9,8 @@
   - for Lumi Lights, Lumi Lights `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
   - for Lumi PBR Ext, Lumi PBR Ext `wip` branch: https://github.com/spiralhalo/LumiPBRExt/tree/wip
   - for Lumi PBR Compat, currently unsupported.
-2. step 2 - install [latest Canvas github release](https://github.com/grondag/canvas/releases). **If it doesn't RENDER, check the commit log of `wip` branch to see the latest supported Canvas version.**
-3. step 3 - put Lumi Lights, etc. in `resourcepacks` folder. **If they don't show up in resourcepacks menu, try unzipping the zip files directly into `resourcepacks`.**
+2. step 2 - install [latest Canvas github release](https://github.com/grondag/canvas/releases)
+3. step 3 - put Lumi Lights, etc. in `resourcepacks` folder and activate them. **If they don't show up in resourcepacks menu, try unzipping the zip files directly into `resourcepacks`.**
 4. step 4 - in Minecraft, go to video settings -> Canvas. change the pipeline to `Lumi Lights` or `Lumi Shadow xx`
 
 **Troubleshooting**
@@ -18,6 +18,7 @@
 - make sure you are using the right version of Minecraft (1.16.x)
 
 If nothing renders:
+- check the commit log, see commit that says "Updated to ..." which indicates latest supported Canvas version.
 - go to Canvas setting and enable shader debug output. close setting and go to `.minecraft/canvas_shader_debug`
 - if there is a `failed` folder, open the first file in that folder in a text editor. the error message will be printed at the end of that file, you can use that to report an issue in (discord channels) #lumi-issues-only, #lumi-general, or lumi lights github issues tab.
 - if there is *no* `failed` folder, the most likely scenario is you used the wrong Canvas version.
