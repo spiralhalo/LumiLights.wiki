@@ -19,7 +19,9 @@
 - make sure you are using the right version of Minecraft (1.16.x)
 
 **Advanced Troubleshooting**
+If nothing renders:
 - go to Canvas setting and enable shader debug output. close setting and go to `.minecraft/canvas_shader_debug`
 - if there is a `failed` folder, open the first file in that folder in a text editor. the error message will be printed at the end of that file, you can use that to report an issue in (discord channels) #lumi-issues-only, #lumi-general, or lumi lights github issues tab.
-- if there is *not* a `failed` folder, something went really wrong with the current active pipeline. *if you're using the shadow pipeline try using regular lumi lights or vice versa*. also your log file will probably grow to 1gb. feel free to salvage some error message if you can, I would just delete it to be honest. if changing pipeline doesn't solve it try restarting minecraft after changing the pipeline. if nothing works consider asking in the discord.
-- if your problem is anything else, feel free to post in #lumi-issues-only channel on the [discord](https://discord.gg/qcyBfhxkgk). sometimes it could be an issue with Canvas. in that case someone will tell you about it on the discord.
+- if there is *no* `failed` folder, the most likely scenario is you used the wrong Canvas version.
+
+If your problem is anything else, feel free to post in #lumi-issues-only channel on the [discord](https://discord.gg/qcyBfhxkgk).
