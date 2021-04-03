@@ -8,7 +8,7 @@
 1. step 1 - create resource pack(s) from these sources:
   - for Lumi Lights, Lumi Lights `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
   - for Lumi PBR Ext, Lumi PBR Ext `wip` branch: https://github.com/spiralhalo/LumiPBRExt/tree/wip
-  - for Lumi PBR Compat, currently doesn't require special branch but support is limited
+  - for Lumi PBR Compat, currently unsupported.
 2. step 2 - download [Canvas github release](https://github.com/grondag/canvas/releases) version that matches the latest Lumi Lights "update" commit. (e.g. commit "Update to 1454" means it requires Canvas 1.0.1454) alternatively, check out #work-in-progress (discord channel) for updates
 3. step 3 - put the files in the respective folders
 4. step 4 - in minecraft, goto video settings -> Canvas. change the pipeline to `Lumi Lights` or `Lumi Shadow xx`
