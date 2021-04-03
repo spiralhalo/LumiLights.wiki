@@ -19,6 +19,7 @@
 - make sure you are using the right version of Minecraft (1.16.x)
 
 **Advanced Troubleshooting**
+
 If nothing renders:
 - go to Canvas setting and enable shader debug output. close setting and go to `.minecraft/canvas_shader_debug`
 - if there is a `failed` folder, open the first file in that folder in a text editor. the error message will be printed at the end of that file, you can use that to report an issue in (discord channels) #lumi-issues-only, #lumi-general, or lumi lights github issues tab.
