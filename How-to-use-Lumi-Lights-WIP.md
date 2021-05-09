@@ -23,7 +23,8 @@ Older Lumi Lights version has been rebranded as "Lumi Lights OG".
 
   - for 1.16.x use Canvas 1.0.1492
   - for 1.17 snapshots (21w14a+) try latest Github release
-  - **note: Canvas is a Fabric mod. requires Fabric modloader (latest ver is recommended) and Fabric api version 0.32.5 ~ 0.32.8 (as of time of writing)**
+  - **note: Canvas is a Fabric mod. requires Fabric modloader (latest ver is recommended)**
+  - **IMPORTANT: Canvas needs *at most* Fabric api version 0.32.5 ~ 0.32.8 (as of time of writing). If you need to use it with newer Fabric api, currently you need to use [this custom build (click here)](https://github.com/spiralhalo/canvas/releases/tag/1.16-lts-3)**
 
 ----
 
