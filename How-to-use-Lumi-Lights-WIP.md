@@ -4,7 +4,7 @@ Lumi Lights `wip` is now also known as "Lumi Lights DEV".
 
 Older Lumi Lights version has been rebranded as "Lumi Lights OG".
 
-## How to use Lumi Lights DEV
+## 1. How to use Lumi Lights DEV
 
 1. **step 1** - create resource pack(s) from these sources (for bleeding edge features):
   - for Lumi Lights, `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
@@ -37,7 +37,7 @@ Older Lumi Lights version has been rebranded as "Lumi Lights OG".
 ----
 
 
-## Troubleshooting
+## 2. Troubleshooting
 - see bold text in previous section
 - make sure you are using the right version of everything (see step 2 above)
 
@@ -49,8 +49,8 @@ Advanced troubleshooting:
 
 If your problem is anything else, feel free to post in #issues channel on the [discord](https://discord.gg/qcyBfhxkgk) or [open an issue](https://github.com/spiralhalo/LumiLights/issues).
 
-## Addendum: How to create a Lumi RP from the repo
-1. Go to Lumi Lights repo main page: https://github.com/spiralhalo/LumiLights
+## Addendum 1: How to create a Lumi RP from the repo
+1. Go to Lumi Lights repo main page https://github.com/spiralhalo/LumiLights or the repo of the other packs (PBR Ext and Compat; see section 1 step 1)
 2. (Optional) If you need the mac compat branch, switch to it by clicking on `wip` and selecting `1.16_mac_compat`
 
 ![image](https://user-images.githubusercontent.com/8444172/117562275-e4e31580-b0c7-11eb-924e-9394e751a459.png)
