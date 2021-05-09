@@ -37,7 +37,7 @@ Older Lumi Lights version has been rebranded as "Lumi Lights OG".
 ----
 
 
-### Troubleshooting
+## Troubleshooting
 - see bold text in previous section
 - make sure you are using the right version of everything (see step 2 above)
 
@@ -49,7 +49,7 @@ Advanced troubleshooting:
 
 If your problem is anything else, feel free to post in #lumi-issues-only channel on the [discord](https://discord.gg/qcyBfhxkgk).
 
-### Addendum: How to create a Lumi RP from the repo
+## Addendum: How to create a Lumi RP from the repo
 1. Go to Lumi Lights repo main page: https://github.com/spiralhalo/LumiLights
 2. (Optional) If you need the mac compat branch, switch to it by clicking on `wip` and selecting `1.16_mac_compat`
 
