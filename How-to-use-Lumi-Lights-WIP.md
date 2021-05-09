@@ -1,4 +1,4 @@
-**Last updated: May 5, 2021**
+**Last updated: May 9, 2021**
 
 Lumi Lights `wip` is now also known as "Lumi Lights DEV".
 
