@@ -10,7 +10,7 @@ Older Lumi Lights version has been rebranded as "Lumi Lights OG".
   - for Lumi Lights, `wip` branch: https://github.com/spiralhalo/LumiLights/tree/wip
   - for Lumi PBR Ext, `wip` branch: https://github.com/spiralhalo/LumiPBRExt/tree/wip
   - for Lumi PBR Compat, `wip` branch: https://github.com/spiralhalo/LumiPBRCompat/tree/wip
-  - **note: you need to understand resourcepack structure for this step**
+  - **note: you need to understand resourcepack structure for this step. there is a guide at the bottom.**
 
 **-OR-** use latest v0.20+ `.zip` releases (ready-to-use resource packs):
   - for Lumi Lights: https://github.com/spiralhalo/LumiLights/releases
@@ -36,7 +36,7 @@ Older Lumi Lights version has been rebranded as "Lumi Lights OG".
 ----
 
 
-**Troubleshooting**
+### Troubleshooting
 - see bold text in previous section
 - make sure you are using the right version of everything (see step 2 above)
 
@@ -47,3 +47,17 @@ Advanced troubleshooting:
 - if there is *no* `failed` folder, the most likely scenario is you used the wrong Canvas version.
 
 If your problem is anything else, feel free to post in #lumi-issues-only channel on the [discord](https://discord.gg/qcyBfhxkgk).
+
+### Addendum: How to create a Lumi RP from the repo
+1. Go to Lumi Lights repo main page: https://github.com/spiralhalo/LumiLights
+2. (Optional) If you need the mac compat branch, switch to it by clicking on `wip` and selecting `1.16_mac_compat`
+
+![image](https://user-images.githubusercontent.com/8444172/117562275-e4e31580-b0c7-11eb-924e-9394e751a459.png)
+
+3. Click the green `Code` button and then `Download as zip`
+
+![image](https://user-images.githubusercontent.com/8444172/117562267-cf6deb80-b0c7-11eb-89b2-48ad27885331.png)
+
+4. **Extract the zip file directly** into your resource packs folder. Don't extract into another folder.
+
+![image](https://user-images.githubusercontent.com/8444172/117562371-bade2300-b0c8-11eb-98d3-2c8440d08827.png)
