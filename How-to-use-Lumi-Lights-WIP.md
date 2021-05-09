@@ -47,7 +47,7 @@ Advanced troubleshooting:
 - if there is a `failed` folder, open the first file in that folder in a text editor. the error message will be printed at the end of that file, you can use that to report an issue in (discord channels) #lumi-issues-only, #lumi-general, or lumi lights github issues tab.
 - if there is *no* `failed` folder, the most likely scenario is you used the wrong Canvas version.
 
-If your problem is anything else, feel free to post in #lumi-issues-only channel on the [discord](https://discord.gg/qcyBfhxkgk).
+If your problem is anything else, feel free to post in #issues channel on the [discord](https://discord.gg/qcyBfhxkgk) or [open an issue](https://github.com/spiralhalo/LumiLights/issues).
 
 ## Addendum: How to create a Lumi RP from the repo
 1. Go to Lumi Lights repo main page: https://github.com/spiralhalo/LumiLights
@@ -62,3 +62,5 @@ If your problem is anything else, feel free to post in #lumi-issues-only channel
 4. **Extract the zip file directly** into your resource packs folder. Don't extract into another folder.
 
 ![image](https://user-images.githubusercontent.com/8444172/117562371-bade2300-b0c8-11eb-98d3-2c8440d08827.png)
+
+Need more help? Feel free to ask on our [discord](https://discord.gg/qcyBfhxkgk).
